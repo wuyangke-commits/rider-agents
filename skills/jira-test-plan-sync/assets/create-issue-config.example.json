@@ -1,0 +1,16 @@
+{
+  "projectKey": "AOCXRAY",
+  "issueType": "Test",
+  "summary": "[Test Plan] [SDET] Test snake_case Secret Name and Data Key Enforcement",
+  "priority": "High",
+  "components": [
+    "GDP - Data Security"
+  ],
+  "labels": [
+    "DataPlatformTeam",
+    "Security"
+  ],
+  "assignee": "rxwu@sscinc.com",
+  "teamId": 515,
+  "extraFields": {}
+}
